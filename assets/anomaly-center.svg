@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect width="960" height="440" rx="10" fill="#f6f7f9"/>
+  <rect x="24" y="20" width="912" height="48" rx="12" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="44" y="50" font-size="15" font-weight="800" fill="#991b1b">🚨 System alert: 3 items need attention <tspan font-weight="500" fill="#6b7280">(14 rejected web attempts in 24h • 1 IP locked)</tspan></text>
+  <text x="806" y="50" font-size="13" font-weight="800" fill="#b91c1c">See details →</text>
+  <rect x="24" y="84" width="912" height="336" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="44" y="118" font-size="18" font-weight="800" fill="#111827">Anomaly center</text>
+  <rect x="200" y="100" width="190" height="26" rx="13" fill="#fee2e2"/><text x="214" y="118" font-size="13" font-weight="700" fill="#991b1b">3 alerts (1 critical)</text>
+  <rect x="804" y="100" width="112" height="30" rx="6" fill="#fff" stroke="#d1d5db"/><text x="822" y="120" font-size="13" fill="#374151">Scan again</text>
+  <g font-size="14">
+    <rect x="44" y="144" width="872" height="78" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+    <text x="62" y="172" font-weight="800" fill="#991b1b">🚨 <tspan font-size="11" fill="#7f1d1d">WEB ORDERS</tspan>  14 rejected attempts in 24h • 1 IP auto-locked</text>
+    <text x="62" y="198" fill="#6b7280">API tool ×5, failed human check ×8, fake prefix ×1. Lock expires in 23h. Owner can unlock.</text>
+    <rect x="44" y="234" width="872" height="78" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="62" y="262" font-weight="800" fill="#92400e">⚠️ <tspan font-size="11" fill="#78350f">DELIVERY</tspan>  1 delivery in progress for more than 90 minutes</text>
+    <text x="62" y="288" fill="#6b7280">Order WEB-0000-000 • shipper "Driver A" • COD 190,000₫ not settled</text>
+    <rect x="44" y="324" width="872" height="78" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="62" y="352" font-weight="800" fill="#92400e">⚠️ <tspan font-size="11" fill="#78350f">POS</tspan>  3 voided orders today (above usual)</text>
+    <text x="62" y="378" fill="#6b7280">Terminal M2 • reasons: customer changed mind ×2, wrong table ×1</text>
+  </g>
+  <text x="44" y="434" font-size="11" fill="#9ca3af">Illustration with fictional data.</text>
+</svg>
