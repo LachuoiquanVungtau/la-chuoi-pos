@@ -112,6 +112,16 @@ Read the full process: **[docs/ai-agent-workflow.md](docs/ai-agent-workflow.md)*
 4. **Report-only first.** Anything that issues official documents runs in report-only mode for days before it is allowed to issue real documents.
 5. **Agents are fast; owners decide.** The agents propose; the owner approves anything irreversible. That single rule kept a fast-moving week safe.
 
+## What I'd build next with Grok
+
+Plans, not shipped features. These are the next things I want to try, each on the TEST environment first and under the same owner-approval rules as everything else:
+
+- **End-of-day briefing in Vietnamese.** Read the day's sales, voids, discounts and anomaly log, then give the owner a short spoken summary: what sold, what looked unusual, what to check tomorrow morning.
+- **"Why is this flagged?"** One tap on an anomaly explains in plain language why it was raised and what the staff did around it, so the owner does not have to read raw logs.
+- **Menu setup from a photo.** Photograph a handwritten price list or a new dish, get a draft menu item with modifiers (including "less X, cheaper" options) for the owner to approve.
+- **Web-order helper.** Answer customers' common questions (opening hours, delivery area, what is in a dish) before they order, and hand over to staff for anything else.
+- **A second coding agent in the loop.** Try Grok Build as a reviewer or local agent in the existing multi-agent workflow and compare it honestly against the current setup.
+
 ## About this repository
 
 - This repository is a **public showcase**. The production source code, infrastructure identifiers, credentials, customer data and business figures are **private and intentionally not included**.
@@ -135,5 +145,12 @@ Read the full process: **[docs/ai-agent-workflow.md](docs/ai-agent-workflow.md)*
 - Đối soát tiền chuyển khoản với đơn hàng theo mã thanh toán, chuẩn bị hóa đơn điện tử.
 - Trang chủ quán có trung tâm cảnh báo bất thường.
 - Kiểm thử mô phỏng 2 ngày bán hàng thật.
+
+**Dự định thử với Grok** (chưa làm, đều chạy thử ở bản TEST trước):
+- Tóm tắt cuối ngày bằng giọng nói cho chủ quán: bán gì, có gì bất thường, sáng mai cần kiểm tra gì.
+- Bấm vào một cảnh báo để xem giải thích dễ hiểu vì sao nó bị gắn cờ.
+- Chụp ảnh bảng giá hoặc món mới, ra bản nháp món và tùy chọn để chủ quán duyệt.
+- Trả lời câu hỏi thường gặp của khách trên web trước khi đặt món.
+- Thử Grok Build làm một AI rà soát code trong quy trình hiện tại.
 
 Toàn bộ hình ảnh trong kho này là **minh họa với dữ liệu giả**. Mã nguồn thật, tài khoản, số liệu kinh doanh và thông tin khách hàng **không** được công bố.
